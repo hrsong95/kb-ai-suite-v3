@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+data/kb_ai_suite.db
+data/external/*
+!data/external/README.md
+models/*.joblib
+.pytest_cache/

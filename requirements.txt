@@ -1,0 +1,13 @@
+# Python 3.11 ~ 3.13 권장
+streamlit>=1.50
+pandas>=2.2
+numpy>=1.26
+plotly>=5.24
+scikit-learn>=1.5
+xgboost>=2.1
+joblib>=1.4
+pypdf>=4.0
+python-docx>=1.1
+anthropic>=0.40
+openai>=1.40
+pytest>=8.0
